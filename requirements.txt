@@ -1,0 +1,11 @@
+# Dependencias para Sistema Distribuido Cliente-Servidor
+
+# Para PostgreSQL (recomendado)
+psycopg2-binary==2.9.9
+
+# Para MySQL/MariaDB (alternativa)
+mysql-connector-python==8.2.0
+
+# Nota: Solo instala el conector de la base de datos que uses
+# PostgreSQL: pip install psycopg2-binary
+# MySQL:      pip install mysql-connector-python

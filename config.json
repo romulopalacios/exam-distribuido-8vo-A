@@ -1,0 +1,14 @@
+{
+    "server": {
+        "host": "localhost",
+        "port": 5555
+    },
+    "database": {
+        "db_type": "postgresql",
+        "host": "localhost",
+        "port": 5432,
+        "database": "sistema_distribuido",
+        "user": "postgres",
+        "password": "1234"
+    }
+}
